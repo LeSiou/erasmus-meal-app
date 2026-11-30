@@ -2,7 +2,7 @@
  * Erasmus Meal Planner - Validated Week 11 Menu (Bergamo v30.0)
  * Semaine du 30/11 au 06/12 : 4 soirs (départ vendredi matin, retour dimanche soir).
  * Finir la mozzarella, la pancetta (reste au congélateur) et les 7 œufs. Congélateur : steak haché.
- * Courses Carrefour Market : 2 pommes de terre, 1 courgette, lentilles en boîte (~2,40 € total).
+ * Courses Carrefour Market : 2 pommes de terre, 1 courgette, lentilles en boîte, céréales (~6 € total).
  */
 
 const RECIPES_DB = [
@@ -113,4 +113,6 @@ const CURRENT_REAL_WEEK_MENU = {
   dimanche: { midi: null, soir: null }
 };
 
-const EXTRA_GROCERY_ITEMS = [];
+const EXTRA_GROCERY_ITEMS = [
+  { name: "Céréales du matin (Extra chocolat & noisettes)", amount: 1, unit: "paquet", rayon: "Petit-déjeuner & Goûter" }
+];

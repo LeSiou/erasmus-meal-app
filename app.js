@@ -1,5 +1,5 @@
 /**
- * Erasmus Meal & Grocery Planner - App Core Logic (v30.0 Week 11 Menu)
+ * Erasmus Meal & Grocery Planner - App Core Logic (v30.1 Week 11 Menu)
  */
 
 function forceAppRefresh() {
